@@ -40,7 +40,13 @@ cd Medicat_MacOS_USBInstaller
 bash Medicat_Installer_macOS.command
 ```
 
-You can also **double-click** `Medicat_Installer_macOS.command` in Finder. If macOS blocks it, right-click it and choose **Open**.
+To **double-click** it in Finder instead, make it executable once first:
+
+```bash
+chmod +x Medicat_Installer_macOS.command
+```
+
+After that, double-click `Medicat_Installer_macOS.command`. If macOS blocks it, right-click it and choose **Open**.
 
 If you already have the archive, pass its path:
 
